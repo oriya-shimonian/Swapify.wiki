@@ -1,5 +1,6 @@
-
-![Uploading logo.png…]()
+<p align="center">
+  <img src="https://github.com/oriya-shimonian/Swapify/blob/frontend/public/logo-without%20bg.png?raw=true" width="200" alt="Swapify Logo" />
+</p>
 
 Welcome to the Swapify Wiki — your source for understanding the vision, structure, and key features of our platform.
 
