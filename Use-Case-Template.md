@@ -1,5 +1,3 @@
-# Swapify – Use Case Documentation
-
 ## Use Case: Browse Products
 
 **Brief Description:**
